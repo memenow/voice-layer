@@ -33,7 +33,7 @@ ashpd = { version = "0.14.3", default-features = false, features = [
 ] }
 
 [target.'cfg(target_os = "macos")'.dependencies]
-global-hotkey = "0.10.0"
+global-hotkey = "0.11.0"
 
 [features]
 # Optional StatusNotifierItem system tray using pure-Rust ksni (no GTK).
