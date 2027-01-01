@@ -41,6 +41,6 @@ tray = ["dep:ksni"]
 
 [dev-dependencies]
 fontdb = "0.24.0"
-naga = { version = "30.0.2", features = ["wgsl-in"] }
+naga = { version = "31.0.1", features = ["wgsl-in"] }
 tempfile.workspace = true
 voicelayer-testkit.workspace = true
